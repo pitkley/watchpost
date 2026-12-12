@@ -254,7 +254,7 @@ Find a list of packages below
 - License: BSD License
 - Compatible: True
 
-### lefthook-2.1.12
+### lefthook-2.3.2
 
 - HomePage:
 - Author: Evil Martians
@@ -383,7 +383,7 @@ Find a list of packages below
 ### mkdocstrings-python-2.0.8
 
 - HomePage:
-- Author: =?utf-8?q?Timoth=C3=A9e_Mazzucotelli?=
+- Author: Timothée Mazzucotelli
 - License: ISC
 - Compatible: True
 
@@ -544,7 +544,7 @@ Find a list of packages below
 ### ruff-0.16.6
 
 - HomePage: https://docs.astral.sh/ruff
-- Author: "Astral Software Inc."
+- Author: Astral Software Inc., OpenAI
 - License: MIT
 - Compatible: True
 
